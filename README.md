@@ -19,5 +19,5 @@ brew install christophgockel/tap/markdown-style
 <!-- formulae:start -->
 | Formula | Version | Description |
 | --- | --- | --- |
-| [markdown-style](https://github.com/christophgockel/very-good-markdown-style) | 0.2.0 | Opinionated Markdown linter and formatter |
+| [markdown-style](https://github.com/christophgockel/very-good-markdown-style) | 0.2.1 | Opinionated Markdown linter and formatter |
 <!-- formulae:end -->
