@@ -16,6 +16,6 @@ class MarkdownStyle < Formula
   end
 
   test do
-    assert_match "sentence-per-line", shell_output("#{bin}/markdown-style rules")
+    assert_match version.to_s, shell_output("#{bin}/markdown-style --version")
   end
 end

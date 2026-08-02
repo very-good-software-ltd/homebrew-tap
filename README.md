@@ -16,4 +16,8 @@ brew install christophgockel/tap/markdown-style
 
 ## Formulae
 
-- `markdown-style`: an opinionated Markdown linter and formatter ([repository](https://github.com/christophgockel/very-good-markdown-style)).
+<!-- formulae:start -->
+| Formula | Version | Description |
+| --- | --- | --- |
+| [markdown-style](https://github.com/christophgockel/very-good-markdown-style) | 0.1.0 | Opinionated Markdown linter and formatter |
+<!-- formulae:end -->

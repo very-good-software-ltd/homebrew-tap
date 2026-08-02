@@ -1,0 +1,9 @@
+[
+  {
+    "name": "markdown-style",
+    "repo": "christophgockel/very-good-markdown-style",
+    "desc": "Opinionated Markdown linter and formatter",
+    "license": "MIT",
+    "targets": ["aarch64-apple-darwin"]
+  }
+]
