@@ -19,5 +19,5 @@ brew install very-good-software-ltd/tap/markdown-style
 <!-- formulae:start -->
 | Formula | Version | Description |
 | --- | --- | --- |
-| [markdown-style](https://github.com/very-good-software-ltd/markdown-style) | 0.5.1 | Opinionated Markdown linter and formatter |
+| [markdown-style](https://github.com/very-good-software-ltd/markdown-style) | 0.6.0 | Opinionated Markdown linter and formatter |
 <!-- formulae:end -->

@@ -1,13 +1,13 @@
 class MarkdownStyle < Formula
   desc "Opinionated Markdown linter and formatter"
   homepage "https://github.com/very-good-software-ltd/markdown-style"
-  version "0.5.1"
+  version "0.6.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/very-good-software-ltd/markdown-style/releases/download/0.5.1/markdown-style-aarch64-apple-darwin.tar.gz"
-      sha256 "b4a39eaf3122f957bb1d45cccdcaf36cc5870dfc3b27aeae20d4819b2636c3c9"
+      url "https://github.com/very-good-software-ltd/markdown-style/releases/download/0.6.0/markdown-style-aarch64-apple-darwin.tar.gz"
+      sha256 "c0a4487f031eb40bc7bf56d51821e2bc76858f650f537818732921eb5ca8459b"
     end
   end
 
